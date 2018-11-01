@@ -64,3 +64,5 @@ curl -XPUT -H "Content-Type: application/json" http://localhost:9200/_all/_setti
 ```
 nc localhost 5000 < merged.log
 ```
+
+And then you can view logs on Kibana: [http://localhost:5601/](http://localhost:5601/)
